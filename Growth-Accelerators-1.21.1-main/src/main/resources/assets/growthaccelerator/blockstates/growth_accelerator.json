@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "axis=x": { "model": "growthaccelerator:block/growth_accelerator", "y": 90 },
+    "axis=y": { "model": "growthaccelerator:block/growth_accelerator" },
+    "axis=z": { "model": "growthaccelerator:block/growth_accelerator", "x": 90 }
+  }
+}

@@ -1,0 +1,18 @@
+modLoader="javafml"
+loaderVersion="[4,)"
+license="MIT"
+
+[[mods]]
+modId="growthaccelerator"
+version="1.0.0"
+displayName="Create Growth Accelerator"
+description='''
+A Create-powered growth accelerator using rotational force.
+'''
+
+[[dependencies.growthaccelerator]]
+modId="create"
+mandatory=true
+versionRange="[0.5,)"
+ordering="NONE"
+side="BOTH"

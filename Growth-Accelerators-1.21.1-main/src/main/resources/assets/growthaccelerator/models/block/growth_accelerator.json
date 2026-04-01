@@ -1,0 +1,7 @@
+{
+  "parent": "create:block/cube_with_shaft",
+  "textures": {
+    "side": "minecraft:block/iron_block",
+    "end": "minecraft:block/iron_block"
+  }
+}
